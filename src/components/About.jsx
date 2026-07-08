@@ -64,12 +64,15 @@ const About = () => {
 
       {/* Description */}
       <div className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]">
-        I am a software engineer with hands-on experience in Python, data
-        engineering, and applied AI. My work spans building internal platforms,
-        automating environments and releases, and developing AI-driven tools
-        such as chatbots and intelligent data utilities. I focus on creating
-        reliable, scalable systems with clear ownership, strong fundamentals,
-        and real-world impact.
+        I am a web designer and front-end developer with hands-on experience in HTML, 
+        CSS, JavaScript, and UI/UX design. My work focuses on designing and building 
+        responsive, user-friendly websites and web applications that combine clean a
+        esthetics with intuitive functionality. I enjoy transforming ideas into engaging 
+        digital experiences, paying close attention to usability, accessibility, and 
+        performance. I am committed to creating modern, scalable, and visually appealing 
+        solutions while continuously expanding my skills and applying best practices in 
+        web design and front-end development.
+
         <div className="mt-5 flex flex-wrap gap-3">
           {profileLinks.map((profile, index) => (
             <ProfileCard key={index} {...profile} />

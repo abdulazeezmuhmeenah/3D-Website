@@ -70,11 +70,11 @@ const services = [
     icon: creator,
   },
   {
-    title: 'DevOps Engineer',
+    title: 'Front-End Development',
     icon: backend,
   },
   {
-    title: 'AI / ML Engineer',
+    title: 'Web Design',
     icon: mobile,
   },
   {
@@ -153,26 +153,6 @@ const technologies = [
   {
     name: 'Tailwind CSS',
     icon: tailwind,
-  },
-  {
-    name: 'Spring Boot',
-    icon: springboot,
-  },
-  {
-    name: 'Ansible',
-    icon: ansible,
-  },
-  {
-    name: 'Jenkins',
-    icon: jenkins,
-  },
-  {
-    name: 'Docker',
-    icon: docker,
-  },
-  {
-    name: 'Kubernetes',
-    icon: k8,
   },
   {
     name: 'Git',

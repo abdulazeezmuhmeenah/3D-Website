@@ -19,17 +19,19 @@ const Hero = () => {
           <div className="flex flex-col gap-6">
             <h1 className="text-white font-black text-[48px] sm:text-[64px] leading-tight">
               IT’S ME <br />
-              <span className="text-[#915eff]">UMANG LODAYA</span>
+              <span className="text-[#915eff]">MUHMEENAH ABDUL AZEEZ</span>
             </h1>
 
             <p className="text-[#dfd9ff] max-w-xl text-[18px] leading-relaxed">
-              Engineer with hands-on experience in Data Science, DevOps, and AI,
-              focused on building production-grade systems, not just models.
+              Front-End Developer and UI/UX Designer with hands-on experience in HTML, 
+              CSS, JavaScript, and user-centered design, passionate about building responsive, 
+              visually engaging, and accessible web applications that deliver seamless user experiences.
+
             </p>
 
             <div className="flex gap-8 mt-4">
               <div>
-                <p className="text-white text-2xl font-bold">15+</p>
+                <p className="text-white text-2xl font-bold">6+</p>
                 <p className="text-secondary text-sm">Projects</p>
               </div>
 
@@ -41,7 +43,7 @@ const Hero = () => {
               </div>
 
               <div>
-                <p className="text-white text-2xl font-bold">AI · DevOps</p>
+                <p className="text-white text-2xl font-bold">Front-End Developer</p>
                 <p className="text-secondary text-sm">Core Focus</p>
               </div>
             </div>
@@ -51,7 +53,7 @@ const Hero = () => {
           <div className="hidden lg:flex justify-center relative">
             <img
               src={profileImg}
-              alt="Umang Lodaya"
+              alt="Muhmeenah Abdul Azeez"
               className="
                 w-[360px] h-[460px]
                 object-cover

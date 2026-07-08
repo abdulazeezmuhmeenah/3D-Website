@@ -5,8 +5,6 @@ import {
   web,
   linkedin,
   github,
-  leetcode,
-  kaggle,
   git,
   java,
   javascript,
@@ -14,12 +12,7 @@ import {
   python,
   reactjs,
   tailwind,
-  docker,
-  ansible,
-  jenkins,
-  k8,
   linux,
-  springboot,
   gochanakya,
   suvidha,
   bnp,
@@ -60,8 +53,6 @@ const profileLinks = [
     icon: github,
     website: 'https://www.github.com/abdulazeezmuhmeenah',
   },
-  
-  
 ];
 
 const services = [

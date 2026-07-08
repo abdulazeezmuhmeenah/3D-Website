@@ -131,7 +131,9 @@ const Contact = () => {
                 <h4 className="text-white text-xs uppercase tracking-wide">
                   Location
                 </h4>
-                <p className="text-secondary text-sm mt-1">Osun State, Nigeria.</p>
+                <p className="text-secondary text-sm mt-1">
+                  Osun State, Nigeria.
+                </p>
               </div>
             </div>
           </div>

@@ -23,10 +23,10 @@ const Hero = () => {
             </h1>
 
             <p className="text-[#dfd9ff] max-w-xl text-[18px] leading-relaxed">
-              Front-End Developer and UI/UX Designer with hands-on experience in HTML, 
-              CSS, JavaScript, and user-centered design, passionate about building responsive, 
-              visually engaging, and accessible web applications that deliver seamless user experiences.
-
+              Front-End Developer and UI/UX Designer with hands-on experience in
+              HTML, CSS, JavaScript, and user-centered design, passionate about
+              building responsive, visually engaging, and accessible web
+              applications that deliver seamless user experiences.
             </p>
 
             <div className="flex gap-8 mt-4">
@@ -43,7 +43,9 @@ const Hero = () => {
               </div>
 
               <div>
-                <p className="text-white text-2xl font-bold">Front-End Developer</p>
+                <p className="text-white text-2xl font-bold">
+                  Front-End Developer
+                </p>
                 <p className="text-secondary text-sm">Core Focus</p>
               </div>
             </div>

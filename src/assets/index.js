@@ -11,24 +11,17 @@ import menu from '/assets/menu.svg';
 import close from '/assets/close.svg';
 
 import github from '/assets/profile/github.png';
-import leetcode from '/assets/profile/leetcode.png';
-import kaggle from '/assets/profile/kaggle.png';
 import linkedin from '/assets/profile/linkedin.png';
 
-import ansible from '/assets/tech/ansible.jpg';
 import cpp from '/assets/tech/cpp.png';
-import docker from '/assets/tech/docker.png';
 import git from '/assets/tech/git.png';
 import java from '/assets/tech/java.png';
 import javascript from '/assets/tech/javascript.png';
-import jenkins from '/assets/tech/jenkins.jpg';
-import k8 from '/assets/tech/k8.jpg';
 import linux from '/assets/tech/linux.png';
 import mysql from '/assets/tech/mysql.png';
 import nodejs from '/assets/tech/nodejs.png';
 import python from '/assets/tech/python.png';
 import reactjs from '/assets/tech/reactjs.png';
-import springboot from '/assets/tech/springboot.jpg';
 import tailwind from '/assets/tech/tailwind.png';
 
 import gochanakya from '/assets/company/gochanakya.jpg';
@@ -48,8 +41,6 @@ export {
   github,
   menu,
   close,
-  leetcode,
-  kaggle,
   linkedin,
   cpp,
   git,
@@ -60,12 +51,7 @@ export {
   python,
   reactjs,
   tailwind,
-  docker,
-  jenkins,
-  k8,
-  springboot,
   linux,
-  ansible,
   gochanakya,
   suvidha,
   bnp,

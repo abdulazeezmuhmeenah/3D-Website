@@ -58,23 +58,15 @@ const profileLinks = [
   {
     name: 'Github',
     icon: github,
-    website: 'https://www.github.com/Umang-Lodaya',
+    website: 'https://www.github.com/abdulazeezmuhmeenah',
   },
-  {
-    name: 'LeetCode',
-    icon: leetcode,
-    website: 'https://leetcode.com/u/UmangLodaya/',
-  },
-  {
-    name: 'Kaggle',
-    icon: kaggle,
-    website: 'https://www.kaggle.com/umanglodaya',
-  },
+  
+  
 ];
 
 const services = [
   {
-    title: 'Software Engineer',
+    title: 'UI/UX Design',
     icon: creator,
   },
   {
